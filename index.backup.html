@@ -1,0 +1,449 @@
+<html lang="fr" class="scroll-smooth"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fondation TELEMA - Accélérateur d'Impact</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+        body { font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; }
+        /* Smooth scrolling specifically for anchors */
+        html { scroll-behavior: smooth; }
+        /* Custom scrollbar hiding */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-white text-gray-600 antialiased selection:bg-[#0D8C2D] selection:text-white">
+
+    <!-- TOP BAR: Trust & Contact signals -->
+    <div class="bg-[#0D8C2D] text-white text-xs font-medium py-2">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+            <div class="flex items-center gap-6">
+                <span class="flex items-center gap-2 opacity-90 hover:opacity-100 transition-opacity cursor-pointer">
+                    <i data-lucide="phone" class="w-3.5 h-3.5 stroke-[1.5]"></i> 
+                    <span>(+242) 06 710 1414</span>
+                </span>
+                <span class="flex items-center gap-2 hidden sm:flex opacity-90 hover:opacity-100 transition-opacity cursor-pointer">
+                    <i data-lucide="mail" class="w-3.5 h-3.5 stroke-[1.5]"></i> 
+                    <span>contact@fondationtelema.cg</span>
+                </span>
+            </div>
+            <div class="flex items-center gap-4 opacity-80">
+                <a href="#" class="hover:text-white hover:opacity-100 transition-all"><i data-lucide="linkedin" class="w-3.5 h-3.5 stroke-[1.5]"></i></a>
+                <a href="#" class="hover:text-white hover:opacity-100 transition-all"><i data-lucide="facebook" class="w-3.5 h-3.5 stroke-[1.5]"></i></a>
+                <a href="#" class="hover:text-white hover:opacity-100 transition-all"><i data-lucide="youtube" class="w-3.5 h-3.5 stroke-[1.5]"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAVIGATION: Sticky, High Conversion Focus -->
+    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-xl border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16 md:h-20">
+                
+                <!-- Brand -->
+                <div class="flex-shrink-0 flex items-center gap-3 cursor-pointer group">
+                    <div class="w-9 h-9 relative transition-transform group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gray-100 rounded-full"></div>
+                        <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/917d6f93-fb36-439a-8c48-884b67b35381_1600w.jpg" onerror="this.style.display='none'; this.previousElementSibling.classList.add('bg-[#0D8C2D]')" alt="Logo" class="relative z-10 w-full h-full object-contain p-1">
+                        <!-- Fallback shape if image fails -->
+                        <div class="absolute bottom-0 right-0 w-3 h-3 bg-[#0D8C2D] rounded-full border border-white z-20"></div>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="text-base font-semibold tracking-tight text-gray-900 leading-none">Fondation</span>
+                        <span class="text-base font-bold tracking-tight text-gray-900 leading-none">TELEMA</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden lg:flex items-center gap-8">
+                    <a href="#" class="text-sm font-medium text-gray-600 hover:text-[#0D8C2D] transition-colors">La Fondation</a>
+                    <a href="#" class="text-sm font-medium text-gray-600 hover:text-[#0D8C2D] transition-colors">L'Incubateur</a>
+                    <a href="#" class="text-sm font-medium text-gray-600 hover:text-[#0D8C2D] transition-colors">Nos Résultats</a>
+                    <a href="#" class="text-sm font-medium text-gray-600 hover:text-[#0D8C2D] transition-colors">Actualités</a>
+                </nav>
+
+                <!-- Conversion Actions -->
+                <div class="flex items-center gap-4">
+                    <!-- High Priority CTA for Conversion -->
+                    <a href="#candidature" class="hidden md:inline-flex items-center gap-2 bg-[#0D8C2D] hover:bg-[#0b7a27] text-white px-4 py-2 rounded-lg text-sm font-medium transition-all shadow-sm hover:shadow-green-200 hover:-translate-y-0.5">
+                        <span>Appel à Projets</span>
+                        <i data-lucide="arrow-up-right" class="w-4 h-4 stroke-[1.5]"></i>
+                    </a>
+                    
+                    <!-- Mobile Menu Trigger -->
+                    <button class="lg:hidden p-2 text-gray-600 hover:bg-gray-50 rounded-md">
+                        <i data-lucide="menu" class="w-6 h-6 stroke-[1.5]"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION: Institutional & Impactful -->
+    <section class="relative h-[85vh] md:h-[650px] w-full overflow-hidden flex items-center">
+        <!-- Background with improved overlay for text readability -->
+        <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/4734259a-bad7-422f-981e-ce01e79184f2_1600w.jpg" alt="Jeunes entrepreneurs congolais" class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-r from-gray-900/90 via-gray-900/50 to-transparent"></div>
+        
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="max-w-2xl animate-fade-in-up">
+                <!-- Status Badge -->
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white text-xs font-medium mb-6">
+                    <span class="w-2 h-2 rounded-full bg-[#F2CB05] animate-pulse"></span>
+                    Candidatures 2025 Ouvertes
+                </div>
+                
+                <h1 class="text-4xl md:text-6xl font-semibold text-white tracking-tight mb-6 leading-[1.1]">
+                    De l'idée à l'impact : <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#F2CB05] to-yellow-200">soutenir l'avenir.</span>
+                </h1>
+                
+                <p class="text-lg text-gray-200 mb-10 max-w-lg leading-relaxed font-light">
+                    La Fondation TELEMA accompagne, forme et finance la nouvelle génération d'entrepreneurs congolais pour bâtir une économie locale résiliente.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#candidature" class="inline-flex justify-center items-center gap-2 bg-[#0D8C2D] hover:bg-[#0b7a27] text-white px-8 py-3.5 rounded-lg text-sm font-semibold transition-all shadow-lg hover:shadow-green-500/20">
+                        Déposer un dossier
+                        <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                    </a>
+                    <a href="#decouvrir" class="inline-flex justify-center items-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white px-8 py-3.5 rounded-lg text-sm font-semibold transition-all border border-white/10">
+                        Découvrir nos programmes
+                    </a>
+                </div>
+
+                <!-- Social Proof Mini -->
+                <div class="mt-12 flex items-center gap-4 text-sm text-gray-300">
+                    <div class="flex -space-x-2">
+                        <img class="w-8 h-8 rounded-full border-2 border-gray-900" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;w=64&amp;h=64" alt="">
+                        <img class="w-8 h-8 rounded-full border-2 border-gray-900" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&amp;fit=crop&amp;w=64&amp;h=64" alt="">
+                        <img class="w-8 h-8 rounded-full border-2 border-gray-900" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&amp;fit=crop&amp;w=64&amp;h=64" alt="">
+                    </div>
+                    <p><span class="text-white font-semibold">2,000+</span> entrepreneurs soutenus</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KEY STATS: Clean Grid (Linear Style) -->
+    <section class="border-b border-gray-100 bg-white relative z-10">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-2 md:grid-cols-4 divide-x divide-gray-100">
+                <div class="p-8 text-center hover:bg-gray-50/50 transition-colors">
+                    <div class="text-3xl font-semibold text-gray-900 tracking-tight mb-1">2 259</div>
+                    <div class="text-xs font-medium text-gray-500 uppercase tracking-wide">Candidatures</div>
+                </div>
+                <div class="p-8 text-center hover:bg-gray-50/50 transition-colors">
+                    <div class="text-3xl font-semibold text-[#0D8C2D] tracking-tight mb-1">85</div>
+                    <div class="text-xs font-medium text-gray-500 uppercase tracking-wide">Incubés</div>
+                </div>
+                <div class="p-8 text-center hover:bg-gray-50/50 transition-colors">
+                    <div class="text-3xl font-semibold text-gray-900 tracking-tight mb-1">33</div>
+                    <div class="text-xs font-medium text-gray-500 uppercase tracking-wide">Projets Financés</div>
+                </div>
+                <div class="p-8 text-center hover:bg-gray-50/50 transition-colors">
+                    <div class="text-3xl font-semibold text-[#F2CB05] tracking-tight mb-1">175</div>
+                    <div class="text-xs font-medium text-gray-500 uppercase tracking-wide">Emplois Créés</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROBLEM / SOLUTION: Structured for clarity -->
+    <section id="decouvrir" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <!-- Content -->
+                <div>
+                    <h2 class="text-[#D90718] font-medium text-sm tracking-wide uppercase mb-3">Notre Mission</h2>
+                    <h3 class="text-3xl md:text-4xl font-semibold text-gray-900 tracking-tight mb-6 leading-tight">
+                        Convertir le potentiel de la jeunesse en <span class="text-[#0D8C2D]">réussite économique</span>.
+                    </h3>
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                        Le programme d'appui de la Fondation TELEMA ne se limite pas au financement. Nous bâtissons un écosystème complet pour sécuriser le parcours entrepreneurial.
+                    </p>
+
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4 p-4 rounded-xl hover:bg-gray-50 transition-colors border border-transparent hover:border-gray-100">
+                            <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-green-50 flex items-center justify-center text-[#0D8C2D]">
+                                <i data-lucide="sprout" class="w-5 h-5 stroke-[1.5]"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900 mb-1">Incubation &amp; Formation</h4>
+                                <p class="text-sm text-gray-500">Accompagnement technique pour structurer des projets bancables.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4 p-4 rounded-xl hover:bg-gray-50 transition-colors border border-transparent hover:border-gray-100">
+                            <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-yellow-50 flex items-center justify-center text-[#d4b104]">
+                                <i data-lucide="coins" class="w-5 h-5 stroke-[1.5]"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900 mb-1">Accès au Financement</h4>
+                                <p class="text-sm text-gray-500">Subventions et garanties pour faciliter l'accès au crédit bancaire.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 p-4 rounded-xl hover:bg-gray-50 transition-colors border border-transparent hover:border-gray-100">
+                            <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-blue-50 flex items-center justify-center text-blue-600">
+                                <i data-lucide="trending-up" class="w-5 h-5 stroke-[1.5]"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900 mb-1">Suivi Post-Création</h4>
+                                <p class="text-sm text-gray-500">Mentorat continu pour assurer la pérennité de l'activité.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Visual -->
+                <div class="relative">
+                    <div class="absolute inset-0 bg-gradient-to-tr from-[#0D8C2D]/20 to-transparent rounded-2xl transform translate-x-4 translate-y-4"></div>
+                    <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&amp;w=2070&amp;auto=format&amp;fit=crop" alt="Session de travail" class="relative rounded-2xl shadow-xl border border-gray-100 w-full object-cover h-[500px]">
+                    
+                    <!-- Floating Card -->
+                    <div class="absolute bottom-8 left-8 bg-white p-4 rounded-xl shadow-lg border border-gray-100 max-w-xs animate-fade-in-up">
+                        <div class="flex items-center gap-3 mb-2">
+                            <div class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></div>
+                            <span class="text-xs font-semibold text-gray-900 uppercase">Impact Direct</span>
+                        </div>
+                        <p class="text-sm text-gray-600">"Grâce à Telema, j'ai transformé mon atelier artisanal en PME."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAP / REGIONAL: Clean & Informative -->
+    <section class="py-24 bg-gray-50 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="flex-1 order-2 md:order-1 relative">
+                    <!-- Stylized Map Representation -->
+                    <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/917d6f93-fb36-439a-8c48-884b67b35381_1600w.jpg" class="w-full max-w-md mx-auto mix-blend-multiply opacity-80" alt="Carte du Congo">
+                    
+                    <!-- Interactive Points (Visual Only) -->
+                    <div class="absolute top-1/2 left-1/2 w-4 h-4 bg-[#D90718] rounded-full border-2 border-white shadow-sm transform -translate-x-8 -translate-y-12"></div>
+                    <div class="absolute top-1/3 left-1/2 w-3 h-3 bg-[#0D8C2D] rounded-full border-2 border-white shadow-sm"></div>
+                    <div class="absolute bottom-1/4 left-1/3 w-3 h-3 bg-[#0D8C2D] rounded-full border-2 border-white shadow-sm"></div>
+                </div>
+                
+                <div class="flex-1 order-1 md:order-2">
+                    <h3 class="text-3xl font-semibold text-gray-900 tracking-tight mb-4">Un ancrage territorial fort</h3>
+                    <p class="text-gray-600 mb-8 text-lg">
+                        De Brazzaville à Pointe-Noire, en passant par Dolisie et Oyo, nous identifions les talents au plus près des réalités locales.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-white p-4 rounded-lg shadow-sm border border-gray-100">
+                            <span class="block text-2xl font-semibold text-gray-900">4</span>
+                            <span class="text-sm text-gray-500">Antennes régionales</span>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm border border-gray-100">
+                            <span class="block text-2xl font-semibold text-gray-900">100%</span>
+                            <span class="text-sm text-gray-500">Couverture nationale</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION: Strategic Conversion Point (Added based on request) -->
+    <section id="candidature" class="py-24 bg-[#0D0D0D] relative overflow-hidden">
+        <!-- Abstract background pattern -->
+        <div class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-[#0D8C2D]/20 to-transparent"></div>
+        <div class="absolute bottom-0 left-0 w-1/2 h-full bg-gradient-to-r from-[#D90718]/10 to-transparent"></div>
+        
+        <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
+            <h2 class="text-3xl md:text-5xl font-semibold text-white tracking-tight mb-6">Vous avez un projet innovant ?</h2>
+            <p class="text-xl text-gray-400 mb-10 leading-relaxed max-w-2xl mx-auto">
+                La campagne 2025 est lancée. Rejoignez les 85 entrepreneurs qui changent déjà le visage du Congo.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#" class="inline-flex justify-center items-center gap-2 bg-[#0D8C2D] hover:bg-[#0b7a27] text-white px-8 py-4 rounded-lg text-base font-semibold transition-all shadow-xl hover:shadow-green-900/50 transform hover:-translate-y-1">
+                    <i data-lucide="file-check" class="w-5 h-5"></i>
+                    Postuler maintenant
+                </a>
+                <a href="#" class="inline-flex justify-center items-center gap-2 bg-white text-gray-900 px-8 py-4 rounded-lg text-base font-semibold transition-all hover:bg-gray-100">
+                    Critères d'éligibilité
+                </a>
+            </div>
+            <p class="mt-6 text-sm text-gray-500">Clôture des candidatures : 30 Mars 2025</p>
+        </div>
+    </section>
+
+    <!-- DOCUMENTS & REPORT: Modern Card -->
+    <section class="py-20 bg-white border-b border-gray-100">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 flex flex-col md:flex-row items-center gap-8 shadow-sm hover:shadow-md transition-shadow">
+                <div class="w-full md:w-48 h-64 bg-white rounded-lg shadow-sm overflow-hidden relative group flex-shrink-0 border border-gray-200">
+                    <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/c543a9e1-f226-4ced-80b0-feb8445a75b9_1600w.jpg" class="w-full h-full object-cover opacity-90 group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 flex items-center justify-center bg-black/5 group-hover:bg-black/10 transition-colors">
+                        <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-lg">
+                            <i data-lucide="arrow-down" class="w-5 h-5 text-gray-900"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex-1 text-center md:text-left">
+                    <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full bg-blue-50 text-blue-700 text-xs font-medium mb-3">
+                        Transparence
+                    </div>
+                    <h3 class="text-2xl font-semibold text-gray-900 mb-2">Rapport d'activité 2024</h3>
+                    <p class="text-gray-500 mb-6 max-w-lg">Découvrez en détail l'allocation de nos ressources, les projets financés et l'impact social généré au cours de l'année écoulée.</p>
+                    <a href="#" class="text-[#0D8C2D] font-medium inline-flex items-center gap-2 hover:underline decoration-2 underline-offset-4">
+                        Télécharger le rapport (PDF)
+                        <i data-lucide="download" class="w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWS: Grid Layout -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-2xl font-semibold text-gray-900 tracking-tight">Actualités</h2>
+                    <p class="text-gray-500 mt-2">Les dernières nouvelles de l'écosystème.</p>
+                </div>
+                <a href="#" class="hidden md:flex items-center gap-1 text-sm font-medium text-gray-500 hover:text-gray-900 transition-colors">
+                    Voir tout <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <article class="group cursor-pointer">
+                    <div class="rounded-xl overflow-hidden mb-4 relative aspect-video">
+                        <img src="https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?q=80&amp;w=2070&amp;auto=format&amp;fit=crop" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-colors"></div>
+                    </div>
+                    <div class="flex items-center gap-3 text-xs text-gray-400 mb-3">
+                        <span class="px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 font-medium">Témoignage</span>
+                        <span>12 Oct 2024</span>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2 group-hover:text-[#0D8C2D] transition-colors leading-tight">
+                        Visite de suivi du projet Goffarte : une réussite industrielle.
+                    </h3>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="group cursor-pointer">
+                    <div class="rounded-xl overflow-hidden mb-4 relative aspect-video">
+                        <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/5bab247f-35d9-400d-a82b-fd87cfe913d2_1600w.webp" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    </div>
+                    <div class="flex items-center gap-3 text-xs text-gray-400 mb-3">
+                        <span class="px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 font-medium">Formation</span>
+                        <span>05 Oct 2024</span>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2 group-hover:text-[#0D8C2D] transition-colors leading-tight">
+                        Conférence : construire et réussir sa carrière professionnelle.
+                    </h3>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="group cursor-pointer">
+                    <div class="rounded-xl overflow-hidden mb-4 relative aspect-video">
+                        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&amp;w=2070&amp;auto=format&amp;fit=crop" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    </div>
+                    <div class="flex items-center gap-3 text-xs text-gray-400 mb-3">
+                        <span class="px-2 py-0.5 rounded-full bg-gray-100 text-gray-600 font-medium">Event</span>
+                        <span>28 Sept 2024</span>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2 group-hover:text-[#0D8C2D] transition-colors leading-tight">
+                        Rencontre avec la 3ème cohorte : Synergies et partenariats.
+                    </h3>
+                </article>
+            </div>
+            
+            <div class="mt-8 md:hidden text-center">
+                 <a href="#" class="inline-flex items-center gap-1 text-sm font-medium text-gray-900">
+                    Voir toutes les actualités <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER: Dark, Organized, Functional -->
+    <footer class="bg-gray-900 text-gray-400 py-16 text-sm border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <!-- Brand Info -->
+                <div class="space-y-4">
+                    <div class="flex flex-col">
+                        <span class="text-white font-semibold text-lg leading-none">Fondation</span>
+                        <span class="text-white font-bold text-lg leading-none">TELEMA</span>
+                    </div>
+                    <p class="leading-relaxed text-gray-500 max-w-xs">
+                        Agir pour l'entrepreneuriat des jeunes. Une initiative engagée pour le développement économique du Congo.
+                    </p>
+                    <div class="flex gap-4 pt-2">
+                         <a href="#" class="text-gray-400 hover:text-white transition-colors"><i data-lucide="twitter" class="w-5 h-5"></i></a>
+                         <a href="#" class="text-gray-400 hover:text-white transition-colors"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                         <a href="#" class="text-gray-400 hover:text-white transition-colors"><i data-lucide="linkedin" class="w-5 h-5"></i></a>
+                    </div>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h4 class="text-white font-semibold mb-6 uppercase tracking-wider text-xs">Nous contacter</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="map-pin" class="w-4 h-4 mt-0.5 text-[#0D8C2D]"></i>
+                            <span>Boulevard Denis Sassou N'Guesso,<br>Immeuble CAP INFO, Brazzaville</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i data-lucide="phone" class="w-4 h-4 text-[#0D8C2D]"></i>
+                            <span>+242 06 710 14 14</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i data-lucide="mail" class="w-4 h-4 text-[#0D8C2D]"></i>
+                            <span>contact@fondationtelema.cg</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-semibold mb-6 uppercase tracking-wider text-xs">Plan du site</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="hover:text-[#0D8C2D] transition-colors">À propos</a></li>
+                        <li><a href="#" class="hover:text-[#0D8C2D] transition-colors">Programme d'incubation</a></li>
+                        <li><a href="#" class="hover:text-[#0D8C2D] transition-colors">Témoignages</a></li>
+                        <li><a href="#" class="hover:text-[#0D8C2D] transition-colors">Ressources &amp; FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter / Action -->
+                <div>
+                    <h4 class="text-white font-semibold mb-6 uppercase tracking-wider text-xs">Newsletter</h4>
+                    <p class="mb-4 text-xs">Restez informé des prochains appels à projets.</p>
+                    <form class="flex flex-col gap-2">
+                        <input type="email" placeholder="Email professionnel" class="bg-gray-800 border-none rounded-lg px-4 py-3 text-white placeholder-gray-500 focus:ring-1 focus:ring-[#0D8C2D] w-full text-sm">
+                        <button type="button" class="bg-[#0D8C2D] hover:bg-[#0b7a27] text-white px-4 py-3 rounded-lg text-sm font-medium transition-colors w-full">
+                            S'inscrire
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-600">
+                <p>© 2024 Fondation Telema. Tous droits réservés.</p>
+                <div class="flex gap-6">
+                    <a href="#" class="hover:text-white transition-colors">Mentions légales</a>
+                    <a href="#" class="hover:text-white transition-colors">Confidentialité</a>
+                    <a href="#" class="hover:text-white transition-colors">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body></html>
